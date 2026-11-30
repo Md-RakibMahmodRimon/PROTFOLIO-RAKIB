@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1200">
+    <meta name="theme-color" content="#0a101e">
+    <meta name="description" content="A personal portfolio for a software engineering student.">
+    <title>Rakib — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap nav-row">
+        <a class="brand" href="#home" aria-label="Welcome, back to top">Welcome</a>
+        <nav id="primary-navigation" class="nav-links" aria-label="Primary navigation">
+          <a class="active" href="#home">Home</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#research">Research</a>
+          <a href="#achievements">Achievements</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="nav-actions">
+          <button id="theme-toggle" class="icon-button" type="button" aria-label="Switch to light theme" title="Toggle theme"><span id="theme-icon" aria-hidden="true">☀</span></button>
+          <button id="menu-toggle" class="icon-button menu-button" type="button" aria-label="Open navigation" aria-controls="primary-navigation" aria-expanded="false"><span id="menu-icon" aria-hidden="true">☰</span></button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section id="home" class="hero" aria-labelledby="hero-title">
+        <div class="orb one" aria-hidden="true"></div>
+        <div class="orb two" aria-hidden="true"></div>
+        <div class="wrap hero-grid">
+          <div class="reveal">
+            <span class="eyebrow">Hello, I’m</span>
+            <h1 id="hero-title"><span class="hero-name">MD. RAKIB MAHMUD RIMON</span></h1>
+            <p class="hero-role">Student And Beginner Web Developer</p>
+            <p class="lead">I’m a Software Engineering student at Daffodil International University. I’m passionate about understanding how websites work, building creative projects, and exploring new ideas through research and continuous learning.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
+              <a class="btn btn-secondary" href="#contact">Get in touch <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+          <div class="photo-frame reveal">
+            <img id="profile-photo" class="profile-photo" src="/images/rakibpp.jpg" alt="Portrait of Rakib wearing a denim jacket in a sunlit hallway">
+            <div id="photo-fallback" class="photo-fallback" role="img" aria-label="Profile photo placeholder" hidden>
+              <div class="avatar-symbol" aria-hidden="true">
+                <svg viewBox="0 0 100 100">
+                  <circle cx="50" cy="35" r="17" fill="currentColor" opacity=".8" />
+                  <path d="M17 85c3-19 15-29 33-29s30 10 33 29" fill="currentColor" opacity=".8" />
+                </svg>
+              </div>
+              <strong>Add images/profile.jpg</strong>
+            </div>
+            <div class="photo-badge">SOFTWARE ENGINEER</div>
+          </div>
+        </div>
+      </section>
+      <section id="skills" class="section" aria-labelledby="skills-title">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <span class="eyebrow">01 Toolkit</span>
+            <h2 id="skills-title">Skills &amp; <span class="gradient-text">tools.</span></h2>
+            <p>Technologies I’m exploring, learning, and applying through hands on projects.</p>
+          </div>
+          <div class="cards-3">
+            <article class="glass card reveal">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="m8 5-7 7 7 7M16 5l7 7-7 7M14 3l-4 18" /></svg>
+              </div>
+              <h3>Programming Fundamentals</h3>
+              <p>Building programming skills and understanding core concepts through practical learning and problem solving.</p>
+              <div class="chips">
+                <span class="chip">C , Java , SQL</span>
+                <span class="chip">HTML, CSS , Java Script</span>
+              </div>
+            </article>
+            <article class="glass card reveal">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <rect x="2" y="3" width="14" height="12" rx="2" />
+                  <path d="M9 15v4m-4 0h8M19 5v3m-1.5-1.5h3M19 12v1m0 5v1m-3-3h-1m8 0h-1" />
+                  <circle cx="19" cy="16" r="3" />
+                </svg>
+              </div>
+              <h3>Digital Tools &amp; AI Applications</h3>
+              <p>Using digital tools and AI applications to improve productivity, creativity, and workflow.</p>
+              <div class="chips">
+                <span class="chip">MS Office, Canva, Figma, Draw.io</span>
+                <span class="chip">Claude, ChatGpt, Gemini, Grok</span>
+              </div>
+            </article>
+            <article class="glass card reveal">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <circle cx="12" cy="7" r="3" />
+                  <path d="M5 20v-2a7 7 0 0 1 14 0v2H5ZM4 5a3 3 0 0 0 0 6m16-6a3 3 0 0 1 0 6M2 19v-2a5 5 0 0 1 3-4m17 6v-2a5 5 0 0 0-3-4" />
+                </svg>
+              </div>
+              <h3>Soft Skills</h3>
+              <p>Working collaboratively, sharing ideas, and solving problems through effective communication.</p>
+              <div class="chips">
+                <span class="chip">Communication, Teamwork, Adaptability</span>
+                <span class="chip">Problem Solving, Fast Typing</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="projects" class="section" aria-labelledby="projects-title">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <span class="eyebrow">02 / Selected work</span>
+            <h2 id="projects-title">Things I’ve Built.</h2>
+            <p>A showcase of my projects, ideas, and experiments, highlighting the skills and technologies I use to turn concepts into reality.</p>
+          </div>
+          <div class="cards-3">
+            <article class="glass card reveal">
+              <div class="project-art" aria-hidden="true">
+                <svg viewBox="0 0 100 100">
+                  <rect x="12" y="17" width="76" height="66" rx="8" />
+                  <path d="M12 33h76M25 25h2m6 0h2" />
+                  <circle cx="50" cy="48" r="8" />
+                  <path d="M34 71c1-9 7-14 16-14s15 5 16 14H34Z" />
+                </svg>
+              </div>
+              <h3>Personal Portfolio – My Digital Identity</h3>
+              <p>A responsive personal portfolio website to showcase my skills, projects, achievements, and contact information.</p>
+              <div class="chips">
+                <span class="chip">HTML</span>
+                <span class="chip">CSS</span>
+                <span class="chip">JavaScript</span>
+              </div>
+            </article>
+            <article class="glass card reveal">
+              <div class="project-art alt" aria-hidden="true">
+                <svg viewBox="0 0 100 100">
+                  <path d="M13 35 50 16l37 19H13Zm7 8h60M17 82h66M25 75V44m16 31V44m18 31V44m16 31V44M12 89h76" />
+                  <circle cx="50" cy="28" r="4" />
+                </svg>
+              </div>
+              <h3>Banking Transaction Management System</h3>
+              <p>A C-based banking system that allows users to manage accounts, perform transactions, and maintain secure banking records</p>
+              <div class="chips">
+                <span class="chip">C Fundamentals</span>
+                <span class="chip">Structures and File Handling</span>
+              </div>
+            </article>
+            <article class="glass card reveal">
+              <div class="project-art third" aria-hidden="true">
+                <svg viewBox="0 0 100 100">
+                  <path d="M17 34h10l9 38h42l8-27H33m8 0h38M39 57h42" />
+                  <circle cx="46" cy="80" r="4" />
+                  <circle cx="72" cy="80" r="4" />
+                  <path d="M65 17v6m-3-3h6M79 23v5m-2.5-2.5h5M72 35v3m-1.5-1.5h3" />
+                </svg>
+              </div>
+              <h3>AI-Powered E-Commerce Platform</h3>
+              <p>AI-developed e-commerce platform designed to provide a smooth shopping experience with smart product recommendations and easy product management.</p>
+              <div class="chips">
+                <span class="chip">AI Tools</span>
+                <span class="chip">Database</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="research" class="section" aria-labelledby="research-title">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <span class="eyebrow">03 / Academic interests</span>
+            <h2 id="research-title">Research &amp; <span class="gradient-text">publications.</span></h2>
+            <p>A Collection of my academic projects, coursework, research interests, and future publications as I continue to learn and explore new ideas.</p>
+          </div>
+          <div class="glass list-card reveal">
+            <article class="research-item">
+              <div>
+                <h3>Edge AI in Robotics</h3>
+                <p>Exploring how Edge AI enhances robotics through real time processing, intelligent automation, and faster decision making.</p>
+              </div>
+              <span class="chip">Coursework</span>
+            </article>
+            <article class="research-item">
+              <div>
+                <h3>NexPolicy</h3>
+                <p>A Policy-Driven Edge Cloud Framework for Autonomous UAV Infrastructure Inspection.</p>
+              </div>
+              <span class="chip">IUT Auto Canvas 2.0</span>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="achievements" class="section" aria-labelledby="achievements-title">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <span class="eyebrow">04 / Milestones</span>
+            <h2 id="achievements-title"><span class="gradient-text">Learning, Growing, Achieving.</span></h2>
+            <p>Academic milestones, experiences, and achievements that reflect my growth and progress.</p>
+          </div>
+          <div class="achievement-grid">
+            <article class="glass card reveal">
+              <div class="achievement-number">Academic Journey</div>
+              <p class="journey">
+                <strong>1. SSC</strong><br>
+                MI Model High School<br>
+                GPA — 5.00<br>
+                <strong>2. HSC</strong><br>
+                Mirpur Science College<br>
+                GPA — 4.92<br>
+                <strong>3. B.Sc. in Software Engineering</strong><br>
+                Daffodil International University<br>
+                Currently Studying
+              </p>
+            </article>
+            <article class="glass card reveal">
+              <div class="achievement-number">Experiences</div>
+              <p class="role"><strong>Meta Marketing &amp; Page Management</strong> [1.5 Years]</p>
+              <ul>
+                <li>Managing social media marketing and page operations for an e-commerce business.</li>
+              </ul>
+              <p class="role"><strong>Publication Team – College Sports Club</strong> [1 Year]</p>
+              <ul>
+                <li>Worked with the publication team, contributing to club activities and content.</li>
+              </ul>
+              <p class="role"><strong>Member – Software Engineering Club</strong> [2 Years]</p>
+              <ul>
+                <li>Engaged in software engineering-related activities and collaborative learning.</li>
+              </ul>
+              <p class="role"><strong>Senior Volunteer – 6th International RoboTech Olympiad</strong></p>
+              <ul>
+                <li>Contributed to event operations and coordination as a senior volunteer.</li>
+              </ul>
+            </article>
+            <article class="glass card reveal">
+              <div class="achievement-number">Achievements</div>
+              <p class="role"><strong>Founder PS – Sports Club</strong> [2023]</p>
+              <ul>
+                <li>Served as the Publication Secretary, contributing to content creation, publications, and club activities.</li>
+              </ul>
+              <p class="role"><strong>Participant – IUT AutoMech 2.0</strong> [2026]</p>
+              <ul>
+                <li>Participated in an inter-university automotive engineering competition.</li>
+              </ul>
+              <p class="role"><strong>Best Volunteer – RoboTech Olympiad</strong></p>
+              <ul>
+                <li>Recognized as the Best Volunteer at the 6th International RoboTech Olympiad.</li>
+              </ul>
+              <p class="role"><strong>Research Paper – Accepted for Publication</strong></p>
+              <ul>
+                <li>Research work approved and accepted for publication.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="contact" class="section" aria-labelledby="contact-title">
+        <div class="wrap contact-grid">
+          <div class="contact-copy reveal">
+            <div class="section-head">
+              <span class="eyebrow">05 / Say hello</span>
+              <h2 id="contact-title">Let’s <span class="gradient-text">connect.</span></h2>
+              <p>Have a question, an idea, or just want to say hello? Send a message using the form.</p>
+            </div>
+            <a class="contact-line" href="mailto:rakibmahmud699@gmail.com" aria-label="Email Rakib at rakibmahmud699@gmail.com">rakibmahmud699@gmail.com ↗</a>
+            <p>Prefer social media? You can reach me through the links below.</p>
+            <nav class="social-links" aria-label="Social media">
+              <a id="facebook-link" class="social-link" href="https://www.facebook.com/rakib.mahmud.37266136" target="_blank" rel="noopener noreferrer" aria-label="Facebook — open in a new tab" title="Facebook">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 21v-8h3l.5-4H15V7c0-1.2.5-2 2-2h2V1.5A19 19 0 0 0 16 1c-3 0-5 1.8-5 5v3H8v4h3v8" /></svg>Facebook
+              </a>
+              <a id="whatsapp-link" class="social-link" href="https://wa.me/8801641860879" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp 01641860879 — open in a new tab" title="WhatsApp: 01641860879">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M20.5 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l1.9-5.1a8.5 8.5 0 1 1 15.6-4.4Z" />
+                  <path d="M8.5 8.5c.4 2.8 2.2 4.7 5 5.8l1.4-1.1 2 1.1c-.4 1.6-1.5 2-2.8 1.9-3.8-.5-6.8-3.6-7.2-7.2-.1-1.3.4-2.2 1.6-2.9l1.4 2Z" />
+                </svg>WhatsApp
+              </a>
+              <a id="linkedin-link" class="social-link" href="https://www.linkedin.com/feed/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn — open in a new tab" title="LinkedIn">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="3" />
+                  <path d="M7 10v7m0-10v.1M11 17v-7m0 3a3 3 0 0 1 6 0v4" />
+                </svg>LinkedIn
+              </a>
+            </nav>
+          </div>
+          <div class="glass form-card reveal">
+            <h3>Send a message</h3>
+            <form id="contact-form" action="https://formsubmit.co/ajax/rakibmahmud699@gmail.com" method="POST">
+              <div class="field">
+                <label for="contact-name">Your name</label>
+                <input id="contact-name" name="name" type="text" autocomplete="name" placeholder="Your name" required maxlength="100">
+              </div>
+              <div class="field">
+                <label for="contact-email">Email address</label>
+                <input id="contact-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required maxlength="160">
+              </div>
+              <div class="field">
+                <label for="contact-message">Your message</label>
+                <textarea id="contact-message" name="message" placeholder="Tell me what’s on your mind..." required maxlength="5000"></textarea>
+              </div>
+              <button id="submit-button" class="btn btn-primary submit-button" type="submit">Send message <span aria-hidden="true">↗</span></button>
+              <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-row">
+        <span>© <span id="year"></span> Rakib Mahmud Rimon</span>
+        <div class="footer-links">
+          <a href="#home">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
